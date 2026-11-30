@@ -30,9 +30,11 @@
 │   └── 04_data_storytelling.ipynb           # етап 4: історія для нетехнічної аудиторії
 ├── reports/
 │   ├── figures/                             # усі графіки (PNG)
+│   │   └── slides/                          # графіки для презентації
 │   ├── model_results.csv                    # метрики моделей
 │   ├── feature_importance.csv               # важливість ознак
-│   └── gains.csv                            # ефективність обдзвону за моделлю
+│   ├── gains.csv                            # ефективність обдзвону за моделлю
+│   └── presentation_script.md               # текст доповіді та можливі запитання
 ├── requirements.txt
 └── README.md
 ```
@@ -100,4 +102,4 @@ jupyter notebook
 
 ## Джерело даних
 
-Kaggle — [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM Sample Data Sets)
+Kaggle — [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM Sample Data Sets). Файл `data/raw/Telco-Customer-Churn.csv` — той самий набір даних, що й `WA_Fn-UseC_-Telco-Customer-Churn.csv` на Kaggle (7043 рядки × 21 стовпець).
